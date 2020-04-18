@@ -1,0 +1,1 @@
+Some API with data for postman collection link https://www.getpostman.com/collections/79d21506855eb671d991
